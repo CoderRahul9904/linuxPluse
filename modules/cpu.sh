@@ -17,5 +17,6 @@ get_cpu_cores(){
 }
 
 get_logical_processors(){
-    
+    grep -m 1 '
 }
+
